@@ -1,0 +1,54 @@
+body{
+    background-color:#eef5ff;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+h1,h2{
+    text-align:center;
+    color:#0d6efd;
+    margin:20px 0;
+}
+
+.container{
+    background-color:white;
+    margin-top:30px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px lightgray;
+}
+
+.form-label{
+    font-weight:bold;
+}
+
+.form-control,
+.form-select{
+    border-radius:6px;
+}
+
+.btn{
+    margin-top:10px;
+    margin-right:10px;
+}
+
+table{
+    margin-top:20px;
+}
+
+.table th,
+.table td{
+    text-align:center;
+    vertical-align:middle;
+}
+
+.navbar{
+    box-shadow:0 2px 6px lightgray;
+}
+
+.navbar-brand{
+    font-weight:bold;
+}
+
+.nav-link:hover{
+    color:#0d6efd !important;
+}
